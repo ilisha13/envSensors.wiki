@@ -1,10 +1,12 @@
 **envSensor API list**
 ---
 
+**Device Management APIs**
 
 
+
+---
 **Sensor APIs**
-
 
 
 

@@ -50,9 +50,8 @@ The proposed Architecture is described in the Figure 1 below:
 
 
 
-Fig 1 – Proposed Architecture
 
-Narrative of Proposed System
+**Narrative of Proposed System**
 
 Figure 1 describes the proposed solution. The following narrative provides an idea of how all the elements come together. Researchers will utilize a cloud based IDE, such as Jupyter (used by Bryn Mawr College to teach students how to program in Python). Researchers would write their applications using Python, and utilize APIs to control two categories of devices on the Development Board, Sensors and Actuators. Sensors are generally devise that can sense/read environmental parameters such as temperature and humidity. Actuators are devices that create specific actions on the board, such as activating a Buzzer or a relay (to turn on a motor for example).
 

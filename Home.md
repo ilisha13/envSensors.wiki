@@ -55,10 +55,8 @@ The proposed Architecture is described in the Figure 1 below:
 
 
 
-
-**Narrative of Proposed System**
 ---
-Figure 1 describes the proposed solution. The following narrative provides an idea of how all the elements come together. Researchers will utilize a cloud based IDE, such as Jupyter (used by Bryn Mawr College to teach students how to program in Python). Researchers would write their applications using Python, and utilize APIs to control two categories of devices on the Development Board, Sensors and Actuators. Sensors are generally devise that can sense/read environmental parameters such as temperature and humidity. Actuators are devices that create specific actions on the board, such as activating a Buzzer or a relay (to turn on a motor for example).
+**Narrative of Proposed System** - Figure 1 describes the proposed solution. The following narrative provides an idea of how all the elements come together. Researchers will utilize a cloud based IDE, such as Jupyter (used by Bryn Mawr College to teach students how to program in Python). Researchers would write their applications using Python, and utilize APIs to control two categories of devices on the Development Board, Sensors and Actuators. Sensors are generally devise that can sense/read environmental parameters such as temperature and humidity. Actuators are devices that create specific actions on the board, such as activating a Buzzer or a relay (to turn on a motor for example).
 
 The Development Board for this Project will utilize an Intel Edison Board which runs Yocto Linux . The software framework that will be used to implement the “Web APIs or Web Services” is Node.JS .
 
@@ -83,9 +81,9 @@ In the same way, the same command can be used by Researcher 2 and Researcher 3..
 
 
 
-
-**Primary Project Success Criteria**
 ---
+**Primary Project Success Criteria**
+
 
 We will measure the success of the project based on the following criteria:
 
@@ -113,9 +111,9 @@ We will measure the success of the project based on the following criteria:
 
 7.	Write sample code on Jupyter to test each of the APIs.
 
-
-**Secondary Project Success Criteria**
 ---
+**Secondary Project Success Criteria**
+
 
 The following goals are provided as secondary goals, but will only be implemented if this researcher has sufficient time. If not, this will serve as the basis for future research projects.
 
@@ -123,9 +121,9 @@ The following goals are provided as secondary goals, but will only be implemente
 2.	Learn how to use Load Stress test tools, such as Apache Jmeter .
 3.	Come up with recommendations as to how many researchers can access an Intel Edison, running Node.JS and the Express framework.
 
-
-**Primary Project Deliverables**
 ---
+**Primary Project Deliverables**
+
 
 1.	Installation and setup instructions for the Intel Edison, Node.js, Express and the Grove Indoor Environment Sensing kit.
 

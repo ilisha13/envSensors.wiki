@@ -89,17 +89,18 @@ We will measure the success of the project based on the following criteria:
 
 1.	Demonstrate that Node.js can be used to implement the basic information flow outlined in Figure 1.
 
-2.	Implement the following URI/Web APIs on the Intel Edison, using Node.JS and Express :
-	readTemperature
-	readHumidity
-	readLightLevel
-	readUVLevel
-	readPIRMotion
-	readEncoder
-	readButtonLevel
-	setLCDMessage
-	setRelayOn, setRelayOff
-	setBuzzerOn, setBuzzerOff
+2.	Implement the following URI/Web APIs on the Intel Edison, using Node.JS and Express : 
+
+* 	readTemperature
+* 	readHumidity
+* 	readLightLevel
+* 	readUVLevel
+* 	readPIRMotion
+* 	readEncoder
+* 	readButtonLevel
+* 	setLCDMessage
+* 	setRelayOn, setRelayOff
+* 	setBuzzerOn, setBuzzerOff
 
 3.	Use Chrome to test the URI/Web APIs on the Intel Edison. Each api defined above will be tested.
 

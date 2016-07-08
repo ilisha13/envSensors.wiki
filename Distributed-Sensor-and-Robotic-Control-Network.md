@@ -78,9 +78,9 @@ In the same way, the same command can be used by Researcher 2 and Researcher 3..
 
 
 
----
-**Primary Project Success Criteria**
 
+**Primary Project Success Criteria**
+---
 
 We will measure the success of the project based on the following criteria:
 
@@ -108,8 +108,9 @@ We will measure the success of the project based on the following criteria:
 
 7.	Write sample code on Jupyter to test each of the APIs.
 
----
+
 **Secondary Project Success Criteria**
+---
 
 The following goals are provided as secondary goals, but will only be implemented if this researcher has sufficient time. If not, this will serve as the basis for future research projects.
 

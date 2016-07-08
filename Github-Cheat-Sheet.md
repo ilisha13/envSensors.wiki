@@ -14,6 +14,8 @@ If you haven't already done so, please go ahead and install GitHub. Here's the [
 
 - This command will pull down the latest code from the github and sets up the repository so you can manage the project.
 
+---
+
 **Command cheat sheet**
 
 The following commands are generally all you will need for basic management for repository management commands.

@@ -13,8 +13,8 @@
 [Tortoise GIT](https://tortoisegit.org/) - Windows shell for GIT (based on the Tortoise SVN). Haven't tried this so try at your own risk. 
 
 [GitHub Extensions for Visual Studio](https://visualstudio.github.com/)- Check this out for download and setup instructions to get github working under the Visual Studio IDE.
+ 
 ---
-
 **Tools and Utilities**
 
 [NMAP](https://nmap.org/) - Useful tool for port mapping. Good for debugging socket issues.

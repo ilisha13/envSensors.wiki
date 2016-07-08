@@ -1,4 +1,4 @@
-**# Development Software**
+**Development Software**
 
 [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)  
 

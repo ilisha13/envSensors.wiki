@@ -12,7 +12,7 @@ If you haven't already done so, please go ahead and install GitHub. Here's the [
 
     git clone https://github.com/ilisha13/envSensors.wiki.git
 
-- This command will pull down the latest code from the github and sets up the repository so you can manage the project.
+- This command will pull down the latest code from the github and sets up the repository so you can dowload the project.
 
 ---
 

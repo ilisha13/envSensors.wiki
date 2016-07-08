@@ -4,3 +4,4 @@
 
 [Tool Chain and Utilities](https://github.com/ilisha13/envSensors/wiki/Tool-Chain-and-setup)
 
+[Setting up the Intel Edison](https://github.com/ilisha13/envSensors/wiki/Setting-up-the-Intel-Edison-(TBD))

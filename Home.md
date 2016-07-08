@@ -2,7 +2,7 @@ Distributed Sensor and Robotic Control Network
 ---
 
 ---
-**Project Brief** - Developing a distributed embedded computing application development framework for sensor and robotics control purposes 
+**Project Brief** - The objective of this project is to create  a distributed embedded computing application development framework for sensor and robotics control purposes, that allows for multiple embedded systems, be they sensors or robotics platforms, to advertise their capabilities and allow a broad community of developers, researchers and educators to access those resources
 
 ---
 **Background Statement** - More and more researchers and educators are utilizing relatively low cost Development Boards  such as the Raspberry Pi , and the Intel Edison , to accomplish a variety of tasks, including running scientific experiments , environmental sensing, remote monitoring and teaching students how to program.

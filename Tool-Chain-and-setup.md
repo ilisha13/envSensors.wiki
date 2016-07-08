@@ -12,6 +12,7 @@
 
 [Tortoise GIT](https://tortoisegit.org/) - Windows shell for GIT (based on the Tortoise SVN). Haven't tried this so try at your own risk. 
 
+---
 
 **Tools and Utilities**
 

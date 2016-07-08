@@ -120,8 +120,9 @@ The following goals are provided as secondary goals, but will only be implemente
 2.	Learn how to use Load Stress test tools, such as Apache Jmeter .
 3.	Come up with recommendations as to how many researchers can access an Intel Edison, running Node.JS and the Express framework.
 
----
+
 **Primary Project Deliverables**
+---
 
 1.	Installation and setup instructions for the Intel Edison, Node.js, Express and the Grove Indoor Environment Sensing kit.
 

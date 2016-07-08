@@ -1,5 +1,5 @@
+Distributed Sensor and Robotic Control Network
 ---
-**Project Title** - Distributed Sensor and Robotic Control Network
 
 ---
 **Project Brief** - Developing a distributed embedded computing application development framework for sensor and robotics control purposes 

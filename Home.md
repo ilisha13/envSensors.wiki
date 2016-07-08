@@ -66,7 +66,7 @@ As an example, say Researcher 1 wishes to read the temperature being recorded by
 
 1.	Using a Browser, such as Chrome, the Researcher types the following command on the address window of the Chrome Browser:
 
-•	http://192.168.1.2/sensor/readTemperature
+•	 http://192.168.1.2/sensor/readTemperature
 
 2.	This command is sent to the Intel Edison (which for this exercise uses the IP Address 192.168.1.2)
 

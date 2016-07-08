@@ -1,0 +1,1 @@
+[Github Cheat Sheet](https://github.com/ilisha13/envSensors/wiki/Github-Cheat-Sheet)

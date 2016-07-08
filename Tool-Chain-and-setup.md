@@ -8,6 +8,8 @@
 
 [SVN Tortoise](https://tortoisesvn.net/) - SVN Client/shell for Windows. Integrated with Windows explorer to allow you to easily check-in or check-out code/do commits and manage revisions/branches. You can use this as an alternative to Git. If you are using Visual Studio, SVN integrates directly into the VS tool chain. Please refer to this [link](https://tortoisesvn.net/visualstudio.html) to find out more about configuring VS to support Visual Studio.
 
+[GIT Tools](https://git-scm.com/downloads) - Click to download the latest GIT client/tools to help you manage your code repositories.
+
 
 
 **Tools and Utilities**

@@ -6,6 +6,8 @@
 
 [Download Node.js](https://nodejs.org/en/) - Application framework for Javascript, that supports asynchronous communication. This is supported by the Intel Edison (and pretty much all Linux based embedded systems).
 
+[SVN Tortoise](https://tortoisesvn.net/) - SVN Client/shell for Windows. Integrated with Windows explorer to allow you to easily check-in or check-out code/do commits and manage revisions/branches. You can use this as an alternative to Git. If you are using Visual Studio, SVN integrates directly into the VS tool chain. Please refer to this [link](https://tortoisesvn.net/visualstudio.html) to find out more about configuring VS to support Visual Studio.
+
 
 
 **Tools and Utilities**

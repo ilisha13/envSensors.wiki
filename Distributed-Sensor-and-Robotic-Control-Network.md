@@ -1,4 +1,6 @@
-**Project Title** - Developing a distributed embedded computing application development framework for sensor and robotics control purposes 
+**Project Title** - Editing Distributed Sensor and Robotic Control Network
+
+**Project Brief** -Developing a distributed embedded computing application development framework for sensor and robotics control purposes 
 
 **Background Statement** - More and more researchers and educators are utilizing relatively low cost Development Boards  such as the Raspberry Pi , and the Intel Edison , to accomplish a variety of tasks, including running scientific experiments , environmental sensing, remote monitoring and teaching students how to program.
 However ordinarily, a setup, such as a sensor network to track environmental parameters in a rainforest, or a light sensor experiment in a student teaching lab, is limited by the following:    

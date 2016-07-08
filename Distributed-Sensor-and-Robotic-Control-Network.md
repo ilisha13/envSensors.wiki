@@ -21,7 +21,7 @@ The goal of this project is to:
 
 The proposed Architecture is described in the Figure 1 below:
 
-
+![](https://github.com/ilisha13/envSensors/blob/master/Figure%201%20-%20Proposed%20Architecture.PNG)
 
 
 

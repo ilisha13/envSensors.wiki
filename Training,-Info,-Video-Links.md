@@ -5,4 +5,6 @@ The following are useful links and information on getting started. Not exhaustiv
 
 [Node.js Tools for Visual Studio: Getting Started](https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2015-Final-Release-Event/Nodejs-Tools-for-Visual-Studio) - Click on this link to get an understanding about using node.js tools from Visual Studio. 
 
+[Visual Studio Python Tutorial](https://www.youtube.com/watch?v=_okUV47eM5c) - Useful link to understand how to use Python on Visual Studio.
+
 [Babel Fish Project](http://www.instructables.com/id/Intel-Edison-Universal-Translator/) - This is my first Intel Edison project that I completed in Jun/July 2015. It's useful since it contains a lot of information and links on setting up the Intel Edison. 

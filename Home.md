@@ -14,7 +14,8 @@ However ordinarily, a setup, such as a sensor network to track environmental par
 •	Each setup may require complicated software or code to control sensors and actuators connected to the Development Boards. Or require technicians with specific skills to calibrate the sensors, making duplicating the setup challenging.
 
 •	Each Development Board or setup used requires the student or researcher to know how to setup the board, configure it, and load the specific software before starting to use the experiment or setup. This can take hours if not days.
-Project goal
+---
+**Project Goals**
 
 The goal of this project is to:
 
@@ -56,7 +57,7 @@ The proposed Architecture is described in the Figure 1 below:
 
 
 ---
-**Narrative of Proposed System** - Figure 1 describes the proposed solution. The following narrative provides an idea of how all the elements come together. Researchers will utilize a cloud based IDE, such as Jupyter (used by Bryn Mawr College to teach students how to program in Python). Researchers would write their applications using Python, and utilize APIs to control two categories of devices on the Development Board, Sensors and Actuators. Sensors are generally devise that can sense/read environmental parameters such as temperature and humidity. Actuators are devices that create specific actions on the board, such as activating a Buzzer or a relay (to turn on a motor for example).
+**Narrative of Proposed System** - Figure 1 describes the proposed solution. The following narrative provides an idea of how all the elements come together. Researchers will utilize a cloud based IDE, such as Jupyter (used by Bryn Mawr College to teach students how to program in Python). Researchers would write their applications using Python, and utilize APIs to control two categories of devices on the Development Board, Sensors and Actuators. Sensors are generally devices that can sense/read environmental parameters such as temperature and humidity. Actuators are devices that create specific actions on the board, such as activating a Buzzer or a relay (to turn on a motor for example).
 
 The Development Board for this Project will utilize an Intel Edison Board which runs Yocto Linux . The software framework that will be used to implement the “Web APIs or Web Services” is Node.JS .
 

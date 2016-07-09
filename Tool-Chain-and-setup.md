@@ -13,6 +13,8 @@
 [Tortoise GIT](https://tortoisegit.org/) - Windows shell for GIT (based on the Tortoise SVN). Haven't tried this so try at your own risk. 
 
 [GitHub Extensions for Visual Studio](https://visualstudio.github.com/)- Check this out for download and setup instructions to get github working under the Visual Studio IDE.
+
+[Node.js Tools for Visual Studio](https://www.visualstudio.com/en-us/features/node-js-vs.aspx) - Click on this to add node.js support in Visual Studio 2015, community edition.
  
 ---
 **Tools and Utilities**

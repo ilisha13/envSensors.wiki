@@ -10,6 +10,8 @@ Node.JS
 
 [Microsoft Node.JS Training](https://www.youtube.com/watch?v=fFgLjwHcYdo&index=1&list=PL1Z_7yg6Pa3AsjQT_hOVuH4cjljXEJpdc) - Excellent but LONG training session on node.js .. over 4 hours! But worth watching.
 
+[How to build NPM packages]( https://www.youtube.com/watch?v=sELoj6e1ffM&index=10&list=PL1Z_7yg6Pa3AsjQT_hOVuH4cjljXEJpdc) - Click on this if you want to learn how to make an NPM package.
+
 ---
 Python
 

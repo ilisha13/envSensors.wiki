@@ -17,6 +17,8 @@ Python
 
 [Visual Studio Python Tutorial](https://www.youtube.com/watch?v=_okUV47eM5c) - Useful link to understand how to use Python on Visual Studio.
 
+[Introduction to Python](https://www.youtube.com/watch?v=tkMTkq-Is6E)- Good intro.
+
 ---
 Other Interesting Links
 

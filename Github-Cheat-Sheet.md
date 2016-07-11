@@ -29,3 +29,7 @@ The following commands are generally all you will need for basic management for 
 4. **git push** - Run this command to push your commits to the online server. 
 
 5. **git pull** - Pulls the latest version of the project from the online repository.
+
+**Useful tutorial**
+
+https://try.github.io/levels/1/challenges/1

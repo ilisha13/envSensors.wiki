@@ -1,7 +1,7 @@
 12th July 2016
 ---
 - Review express/routes ... see how to use these functions
-- create two. js files and add them to the project
+- create multiple js files and add them to the project (research package.json)
 - nodeServer.js (contains all the generic http functions .. no specific sensor dependencies)(check out routing) 
 - sensorFunctions.js (contain the generic sensor APIs ... getTemperature implemented here (sensor dependencies)
 - actuatorFunction.js (contains generic actuator functions -

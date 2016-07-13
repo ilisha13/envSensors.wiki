@@ -14,6 +14,7 @@ However ordinarily, a setup, such as a sensor network to track environmental par
 •	Each setup may require complicated software or code to control sensors and actuators connected to the Development Boards. Or require technicians with specific skills to calibrate the sensors, making duplicating the setup challenging.
 
 •	Each Development Board or setup used requires the student or researcher to know how to setup the board, configure it, and load the specific software before starting to use the experiment or setup. This can take hours if not days.
+
 ---
 **Project Goals**
 
